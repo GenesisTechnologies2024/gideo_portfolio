@@ -1,4 +1,4 @@
-import { ButtonHTMLAttributes, forwardRef, ReactNode, cloneElement, isValidElement } from "react";
+import { ButtonHTMLAttributes, forwardRef, ReactNode, cloneElement, isValidElement, ReactElement } from "react";
 import { cn } from "@/lib/utils";
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -25,10 +25,11 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     );
 
     if (asChild && isValidElement(children)) {
-      return cloneElement(children, {
-        ...children.props,
-        className: cn(baseClasses, children.props.className),
-      } as any);
+      const child = children as ReactElement<any>;
+      return cloneElement(child, {
+        ...child.props,
+        className: cn(baseClasses, child.props?.className),
+      });
     }
 
     return (
