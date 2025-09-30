@@ -1,0 +1,49 @@
+[
+  {
+    "id": "event-1",
+    "title": "Safety Leadership Summit 2024",
+    "startDate": "2024-03-15",
+    "endDate": "2024-03-16",
+    "location": "Kampala Serena Hotel",
+    "description": "A comprehensive summit bringing together safety professionals, industry leaders, and policymakers to discuss the future of workplace safety in East Africa.",
+    "type": "upcoming",
+    "gallery": []
+  },
+  {
+    "id": "event-2",
+    "title": "Youth Entrepreneurship Workshop",
+    "startDate": "2024-02-28",
+    "endDate": "2024-02-28",
+    "location": "Makerere University Business School",
+    "description": "Interactive workshop focusing on building sustainable businesses with safety and community impact at their core.",
+    "type": "upcoming",
+    "gallery": []
+  },
+  {
+    "id": "event-3",
+    "title": "Motorsport Safety Conference 2023",
+    "startDate": "2023-10-20",
+    "endDate": "2023-10-21",
+    "location": "Lubiri Palace Grounds",
+    "description": "Regional conference on motorsport safety standards, featuring international experts and local practitioners.",
+    "type": "past",
+    "gallery": [
+      "/images/events/motorsport-1.jpg",
+      "/images/events/motorsport-2.jpg",
+      "/images/events/motorsport-3.jpg"
+    ]
+  },
+  {
+    "id": "event-4",
+    "title": "Community Safety Initiative Launch",
+    "startDate": "2023-08-12",
+    "endDate": "2023-08-12",
+    "location": "Nakawa Industrial Area",
+    "description": "Official launch of the community safety training program, providing essential safety education to local residents and workers.",
+    "type": "past",
+    "gallery": [
+      "/images/events/community-1.jpg",
+      "/images/events/community-2.jpg"
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "press-1",
+    "publisher": "Uganda Business Journal",
+    "title": "Safety-First Approach Drives Enterprise Growth in Uganda",
+    "date": "2024-01-15",
+    "link": "https://example.com/press-1",
+    "thumbnail": "/images/press/ubj-logo.png",
+    "excerpt": "Gideon Kirumira discusses the importance of safety-led business practices in building sustainable enterprises across Uganda's industrial sector."
+  },
+  {
+    "id": "press-2",
+    "publisher": "East African Business Review",
+    "title": "Building Legacy Through Responsible Entrepreneurship",
+    "date": "2023-11-22",
+    "link": "https://example.com/press-2",
+    "thumbnail": "/images/press/eabr-logo.png",
+    "excerpt": "An in-depth look at how family traditions of stewardship are being modernized for contemporary business challenges."
+  },
+  {
+    "id": "press-3",
+    "publisher": "Kampala Security Times",
+    "title": "Innovation in Private Security: Technology Meets Traditional Values",
+    "date": "2023-09-08",
+    "link": "https://example.com/press-3",
+    "thumbnail": "/images/press/kst-logo.png",
+    "excerpt": "KPI Security Services introduces new training protocols that combine modern technology with time-tested security principles."
+  },
+  {
+    "id": "press-4",
+    "publisher": "African Motorsport Magazine",
+    "title": "Safety Standards in East African Motorsport",
+    "date": "2023-07-14",
+    "link": "https://example.com/press-4",
+    "thumbnail": "/images/press/amm-logo.png",
+    "excerpt": "A comprehensive review of safety initiatives in regional motorsport, featuring insights from industry leaders including Gideon Kirumira."
+  },
+  {
+    "id": "press-5",
+    "publisher": "Uganda Investment Authority",
+    "title": "Youth Empowerment Through Skills Development Programs",
+    "date": "2023-05-30",
+    "link": "https://example.com/press-5",
+    "thumbnail": "/images/press/uia-logo.png",
+    "excerpt": "Highlighting successful public-private partnerships in youth skills development and enterprise training programs."
+  }
+]

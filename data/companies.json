@@ -1,0 +1,83 @@
+[
+  {
+    "id": "trigger-enterprises",
+    "name": "Trigger Enterprises Ltd",
+    "summary": "Fire protection & safety gear supply, installation, and training services",
+    "services": [
+      "Fire protection equipment supply",
+      "Safety gear distribution",
+      "Installation services",
+      "Compliance training",
+      "Risk assessments"
+    ],
+    "highlights": [
+      "National distribution network",
+      "Corporate and industrial clients",
+      "Compliance training programs",
+      "24/7 emergency support"
+    ],
+    "logo": "/images/logos/trigger-enterprises.svg",
+    "images": [
+      "/images/enterprises/trigger-1.jpg",
+      "/images/enterprises/trigger-2.jpg"
+    ],
+    "cta": {
+      "primary": "View Profile",
+      "secondary": "Request Proposal"
+    }
+  },
+  {
+    "id": "kpi-security",
+    "name": "KPI Security Services",
+    "summary": "Manned guarding, event security, and comprehensive risk assessments",
+    "services": [
+      "Manned security services",
+      "Event security",
+      "Risk assessments",
+      "Security consulting",
+      "Incident response"
+    ],
+    "highlights": [
+      "24/7 operations",
+      "Vetted security teams",
+      "Comprehensive incident reporting",
+      "Custom security solutions"
+    ],
+    "logo": "/images/logos/kpi-security.svg",
+    "images": [
+      "/images/enterprises/kpi-1.jpg",
+      "/images/enterprises/kpi-2.jpg"
+    ],
+    "cta": {
+      "primary": "View Profile",
+      "secondary": "Request Site Survey"
+    }
+  },
+  {
+    "id": "gkk-group",
+    "name": "GKK Group",
+    "summary": "Group services, strategic partnerships, and shared operations",
+    "services": [
+      "Strategic partnerships",
+      "Procurement services",
+      "Logistics coordination",
+      "Compliance management",
+      "Shared operations"
+    ],
+    "highlights": [
+      "Integrated service delivery",
+      "Cost-effective solutions",
+      "Streamlined operations",
+      "Strategic partnerships"
+    ],
+    "logo": "/images/logos/gkk-group.svg",
+    "images": [
+      "/images/enterprises/gkk-1.jpg",
+      "/images/enterprises/gkk-2.jpg"
+    ],
+    "cta": {
+      "primary": "View Profile",
+      "secondary": "Learn More"
+    }
+  }
+]

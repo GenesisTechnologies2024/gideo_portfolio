@@ -1,0 +1,74 @@
+{
+  "instagram": {
+    "username": "gideonkirumirakgkk",
+    "profileUrl": "https://instagram.com/gideonkirumirakgkk",
+    "posts": [
+      {
+        "id": "ig-1",
+        "image": "/images/social/instagram-1.jpg",
+        "caption": "Building quietly, with precision—and letting value speak. #Enterprise #Safety #Legacy",
+        "link": "https://instagram.com/p/example1",
+        "date": "2024-01-20"
+      },
+      {
+        "id": "ig-2",
+        "image": "/images/social/instagram-2.jpg",
+        "caption": "Excellence is patience with standards. Today's safety training session with our KPI Security team.",
+        "link": "https://instagram.com/p/example2",
+        "date": "2024-01-18"
+      },
+      {
+        "id": "ig-3",
+        "image": "/images/social/instagram-3.jpg",
+        "caption": "Community partnerships in action. Youth skills development program launch in Nakawa.",
+        "link": "https://instagram.com/p/example3",
+        "date": "2024-01-15"
+      },
+      {
+        "id": "ig-4",
+        "image": "/images/social/instagram-4.jpg",
+        "caption": "Motorsport safety standards matter. Working with Central Motor Club on track safety protocols.",
+        "link": "https://instagram.com/p/example4",
+        "date": "2024-01-12"
+      },
+      {
+        "id": "ig-5",
+        "image": "/images/social/instagram-5.jpg",
+        "caption": "Fire protection equipment installation at one of our corporate clients. Quality and compliance first.",
+        "link": "https://instagram.com/p/example5",
+        "date": "2024-01-10"
+      },
+      {
+        "id": "ig-6",
+        "image": "/images/social/instagram-6.jpg",
+        "caption": "Family legacy meets modern enterprise. Stewardship with impact.",
+        "link": "https://instagram.com/p/example6",
+        "date": "2024-01-08"
+      }
+    ]
+  },
+  "twitter": {
+    "username": "gideonkirumira",
+    "profileUrl": "https://x.com/gideonkirumira",
+    "posts": [
+      {
+        "id": "tw-1",
+        "text": "Safety isn't just about compliance—it's about building trust. When communities feel secure, businesses thrive. #SafetyFirst #CommunityImpact",
+        "link": "https://x.com/gideonkirumira/status/example1",
+        "date": "2024-01-19"
+      },
+      {
+        "id": "tw-2",
+        "text": "The best enterprises are built on foundations of responsibility. Every decision we make today shapes tomorrow's legacy. #ResponsibleGrowth",
+        "link": "https://x.com/gideonkirumira/status/example2",
+        "date": "2024-01-16"
+      },
+      {
+        "id": "tw-3",
+        "text": "Youth empowerment through skills development isn't just good business—it's essential for our region's future. Proud to partner with local communities.",
+        "link": "https://x.com/gideonkirumira/status/example3",
+        "date": "2024-01-13"
+      }
+    ]
+  }
+}
